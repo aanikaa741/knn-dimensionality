@@ -10,10 +10,11 @@ EXPERIMENTAL DESIGN:
     features beyond those 2 are pure noise (random Gaussian, class-
     independent). This isolates the effect of dimensionality: more
     dimensions = more noise = harder for k-NN to find true neighbors.
+  - k=5 throughout (a standard default). n=400 train, 100 test.
   - We vary d from 2 to 200 and measure:
       * Classification accuracy on a held-out test set
       * Wall-clock prediction time per query point
-  - k=5 throughout (a standard default). n=400 train, 100 test.
+  
 
 WHY THIS SHOWS THE CURSE:
   In low dimensions (d=2), the 2 informative features dominate distance
